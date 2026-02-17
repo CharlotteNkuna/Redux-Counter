@@ -1,6 +1,4 @@
 import { useContext, useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
 import AppContext from './store/APPContext'
 import Button from './components/Button'
@@ -13,7 +11,7 @@ function App() {
     <div>
       <h1>Counter: {counter}</h1>
       <Button></Button>
-    
+      <br></br>
       <Products></Products>
     </div>
   )
